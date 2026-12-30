@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Test",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "module": "unittest",
+      "args": []
+    },
+    {
+      "name": "Demo",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "program": "${workspaceFolder}/traffic.py",
+      "args": [
+        "--demo",
+        "--output",
+        "demo"
+      ]
+    }
+  ]
+}
