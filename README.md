@@ -9,7 +9,6 @@ A GitHub Action that archives daily views, visitors and clones.
 [Website](https://uniqueoss.com) · [Releases](https://github.com/uniqueopensource/traffic-dashboard/releases) · [Issues](https://github.com/uniqueopensource/traffic-dashboard/issues)
 
 [![Tests](https://github.com/uniqueopensource/traffic-dashboard/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/uniqueopensource/traffic-dashboard/actions/workflows/test.yml)
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/traffic-dashboard?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/traffic-dashboard/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
 
 </div>
