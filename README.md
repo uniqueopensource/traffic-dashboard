@@ -1,4 +1,32 @@
-# Traffic Dashboard
+<div align="center">
+
+<h1>Traffic Dashboard</h1>
+
+**Keep your GitHub traffic history, and show it in your README.**
+
+A GitHub Action that archives daily views, visitors and clones.
+
+[Website](https://uniqueoss.com) · [Releases](https://github.com/uniqueopensource/traffic-dashboard/releases) · [Issues](https://github.com/uniqueopensource/traffic-dashboard/issues)
+
+[![Tests](https://github.com/uniqueopensource/traffic-dashboard/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/uniqueopensource/traffic-dashboard/actions/workflows/test.yml)
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/traffic-dashboard?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/traffic-dashboard/stargazers)
+[![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
+
+</div>
+
+Run one of these in your repository. It saves the workflow, ready for you to edit.
+
+**Windows (PowerShell)**
+
+```powershell
+New-Item -ItemType Directory -Force .github/workflows | Out-Null; irm https://raw.githubusercontent.com/uniqueopensource/traffic-dashboard/main/assets/refresh.yml -OutFile .github/workflows/traffic-dashboard.yml
+```
+
+**macOS and Linux (Terminal)**
+
+```sh
+curl -fsSL --create-dirs -o .github/workflows/traffic-dashboard.yml https://raw.githubusercontent.com/uniqueopensource/traffic-dashboard/main/assets/refresh.yml
+```
 
 A GitHub Action that archives daily repository traffic and generates a dashboard you can embed in a README.
 
